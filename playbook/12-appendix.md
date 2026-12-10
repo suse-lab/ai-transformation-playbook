@@ -48,6 +48,8 @@ Retrieved or checked between October and December 2026. Figures from consultanci
 | AI Transformation Office | central function that runs AI transformation with cadence, gates, value tracking and governance |
 | Baseline | measured starting value before a change |
 | Deployer / provider | AI Act roles: who uses a system under their authority / who develops it or places it on the market |
+| Eval | a fixed set of test cases an AI agent or prompt must pass before it is used, and again after every change; the AI equivalent of a regression test |
+| Eval pass rate | the share of those test cases a category currently passes |
 | Data owner, steward, custodian | decides the rules / owns quality and upkeep / runs the technology |
 | Gate | decision point with evidence: continue, adjust, stop |
 | Guardian review | review of a result against a fixed rubric by a separate reviewer |
@@ -57,6 +59,7 @@ Retrieved or checked between October and December 2026. Figures from consultanci
 | RAG | retrieval-augmented generation: the AI answers from retrieved documents |
 | Skill | a method written as reusable instructions for an AI assistant |
 | Strict threshold | additional revenue needed to close the cash gap, calculated without freed capacity |
+| Zero-edit rate | the share of AI suggestions a reviewer approves without changing the content; the main evidence that a category has earned more autonomy |
 
 ## Templates
 

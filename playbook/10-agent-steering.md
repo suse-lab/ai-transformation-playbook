@@ -37,7 +37,7 @@ Split the work into categories (for example "standard product question", "safety
 
 Rules:
 - **Every new category starts at C.** Some stay at C for good; that red line is set by the human in command.
-- **Up one level** only in the monthly autonomy review, and only if three values have held for at least eight weeks: eval pass rate in the category's test set, zero-edit rate (approved without change), and no missed escalation in the sample. Thresholds are set per use case and reviewed.
+- **Up one level** only in the monthly autonomy review, and only if three values have held for at least eight weeks: the **eval pass rate** in the category's test set (the share of fixed test cases the system still passes), the **zero-edit rate** (the share of suggestions the reviewer approves without changing the content), and no missed escalation in the sample. Thresholds are set per use case and reviewed.
 - **Down immediately** after a serious incident, a red mark in a legal duty, or any change of model, prompt or sources without a passed eval run.
 - **Co-determination:** moving a category up changes how people work. Inform the works council beforehand (§ 90 BetrVG) and evaluate approval data at team level only (§ 87 (1) no. 6 BetrVG).
 - **Transparency:** once outputs reach customers without a human and customers interact with the system directly, Art. 50 AI Act applies.

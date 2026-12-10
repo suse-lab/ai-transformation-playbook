@@ -51,6 +51,8 @@ flowchart LR
 
 ## Language
 
+Where the playbook says **"the toolkit"**, it means the working system behind it: the 27 methods as AI skills, the agent instructions, the evals and the templates. The toolkit is not public; one method is included in the repository as a sample.
+
 The playbook is in English. The working files behind it (methods, templates, agent instructions) are in German, because they were developed in German. Each method in chapter 3 is summarised in English with its purpose, steps and source, so the playbook can be read without the German files.
 
 ## How this was made
