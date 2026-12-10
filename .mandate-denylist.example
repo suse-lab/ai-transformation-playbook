@@ -1,0 +1,10 @@
+# Deny list for the leak check: one term per line, lines starting with # are ignored.
+# Copy this file to .mandate-denylist and fill it with the terms of your current mandate.
+# .mandate-denylist is in .gitignore and must never be committed.
+#
+# What belongs here: client and group names, site names, names of people,
+# product and project names, distinctive figures from the case.
+Example GmbH
+Example Holding
+Jane Doe
+Project Lighthouse
