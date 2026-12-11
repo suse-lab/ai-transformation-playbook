@@ -129,6 +129,21 @@ Core risks for an assistant that reads company documents:
 
 Minimum measures for a pilot: data classified and cleaned; permissions checked before indexing; the assistant may only read; no active links or images in answers; SSO with multi-factor sign-in; vendor security questions (certifications, data residency, no training on customer data, injection protection, patch process, logs, exit and deletion); a short red-team test before rollout; the AI platform added to the incident and backup plan; a security gate before each phase.
 
+### Reading a vendor's security page: a worked check
+
+Vendor pages answer the security questions in headlines; the vendor matrix needs the evidence behind them. One check, done on 11 December 2026 on the public pages of amber (amber Tech GmbH, Aachen), a German AI platform for company knowledge. It is an example of the method, not a rating of the vendor.
+
+| Claim on the page | What the sources show | Question for the matrix |
+|---|---|---|
+| Hosted in Germany and the EU | The security page names T Cloud data centres in Germany and the EU; the cloud provider's own case study confirms the platform, not the location | Which region, and is it fixed in the contract? |
+| "ISO 27001 certified" | Holds up. The certificate is linked in the trust center: ISO/IEC 27001:2022, issued by RSM Certification GmbH, valid until 24 September 2028. Its scope names AI-based search technologies with hosting and support | Does the scope cover the functions we will use (agents, actions), not only search? |
+| SOC 2 | The vendor says it itself: aligned, not certified | Do our own customers ask for an attestation? |
+| EU AI Act "compliant" | A self-assessment: the vendor's overview classes the product as limited risk; no third-party assessment; it names neither the vendor's role nor the customer's duties | Which duties does the vendor carry as provider, and which stay with us as deployer (4.3)? |
+| Access rights of the source systems are respected | Stated by the vendor; not verifiable from outside | A test with two users of different rights before indexing |
+| "120+ integrations" and "over 70 data sources" on one page; "1,000+" business customers on the site, "more than 400" in the investor's press release of 17 August 2026 | Figures differ by page and by date | The cut-off date and the definition behind every figure |
+
+A headline is a claim, the certificate with its scope is the evidence, and a figure without a date is neither. Here the strongest claim held up one click deeper, and the check still left five questions that no page answers.
+
 **Measures mapped to the OWASP Top 10 for LLM applications (2025):**
 
 | OWASP risk | Measure in the pilot |

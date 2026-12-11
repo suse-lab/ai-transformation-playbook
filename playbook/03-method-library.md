@@ -75,7 +75,7 @@ Reading key: **Step** = where it sits in the process (chapter 2) · **Source** =
 ### Vendor matrix
 - **Purpose:** compare platforms with weighted criteria and derive the AI Act role.
 - **Step:** 5
-- **How:** criteria from the stakeholders who set them (data protection, finance, IT, works council, HR); weights sum to 100; knock-out criteria first; security questions to every vendor (chapter 4); vendor claims checked at the primary source with date.
+- **How:** criteria from the stakeholders who set them (data protection, finance, IT, works council, HR); weights sum to 100; knock-out criteria first; security questions to every vendor (chapter 4); vendor claims checked at the primary source with date (a worked check: chapter 4.5).
 - **Output:** weighted matrix, choice, role (deployer or provider).
 - **Source:** weighted scoring matrix; Model Context Protocol (Anthropic, 25 November 2024) as an integration path.
 

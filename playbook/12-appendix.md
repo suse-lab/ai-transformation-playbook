@@ -41,6 +41,13 @@ Retrieved or checked between October and December 2026. Figures from consultanci
 
 **Methods:** primary sources per method in [chapter 3](03-method-library.md).
 
+**Vendor check example (chapter 4.5), pages read on 11 December 2026**
+- amber, product page, security page and trust center: https://amber.de/ , https://amber.de/sicherheit/ , https://amber.de/trust-center
+- ISO/IEC 27001 certificate RSMCERT.2025.26 and the vendor's EU AI Act overview, both linked in the trust center
+- T-Systems, success story on amber Tech and T Cloud Public: https://www.t-systems.com/de/en/success-stories/cloud-and-infrastructure/llms-from-t-cloud-public
+- NRW.BANK, press release with customer figure, 17 August 2026: https://www.nrwbank.de/de/info-und-service/presseinformationen/2026/260817_PI_amber-Tech.html
+- StartupValley, interview with a founder of amber, 19 August 2026: https://startupvalley.news/de/amber-ki-unternehmen-unternehmenswissen/
+
 ## Glossary
 
 | Term | Meaning |
