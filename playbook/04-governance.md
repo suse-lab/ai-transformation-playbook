@@ -96,7 +96,7 @@ Most mid-sized companies are **deployers** (Art. 3 no. 4): they use a finished s
 | High-risk duties for Annex III systems | 2 December 2027 (after the Omnibus) | deployer duties under Art. 26: use as instructed, human oversight, monitoring, logs, informing workers' representatives |
 | High-risk duties for Annex I systems | 2 August 2028 (after the Omnibus) | AI as a safety component of regulated products. For AI in machinery, one law-firm source (July 2026) reads the Omnibus as moving this to delegated acts; check against the regulation text before relying on the date. |
 
-Dates checked on 10 December 2026 against the Digital Omnibus on AI (Regulation (EU) 2026/1744, published in the Official Journal on 24 July 2026, in force since 27 July 2026). The Omnibus also extends some relief for SMEs to small mid-cap companies, which matters for many Mittelstand firms; check whether your client qualifies. Enforcement of Art. 4 by national authorities is still open.
+Dates checked on 10 December 2026 against the Digital Omnibus on AI (Regulation (EU) 2026/1744, published in the Official Journal on 24 July 2026, in force since 27 July 2026), except the Annex I date for machinery (see table). The Omnibus also extends some relief for SMEs to small mid-cap companies, which matters for many Mittelstand firms; check whether your client qualifies. Enforcement of Art. 4 by national authorities is still open.
 
 **Deployer or provider? (Art. 25)**
 
