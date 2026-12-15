@@ -14,7 +14,7 @@ One page. The rest of the playbook is the evidence for it.
 
 **What runs it.** An agentic system: one framework, many mandates, with a source tag on every statement, marked AI drafts, evals per agent, and a leak check that keeps client data out of the framework.
 
-**Status.** Version 1.0, December 2026. Worked through on one full case study ([what that was](09-lessons.md#the-case-study-behind-these-lessons)), not yet on a client mandate. The worked example is fictional.
+**Status.** Version 1.0, December 2026. Worked through on one full case study ([see chapter 9](09-lessons.md#the-case-study-behind-these-lessons)), not yet on a client mandate. The worked example is fictional.
 
 **Where to start.** Decision makers: [the process](02-process.md), [governance](04-governance.md), [the worked example](07-example.md), [the gate checklists](templates/gate-checklists.md). Hiring managers: [stance](01-stance.md), [the system](05-transformation-os.md), [lessons learned](09-lessons.md), [steering agents](10-agent-steering.md).
 

@@ -32,9 +32,7 @@ Risk sits on top on purpose: quality and risk rank equal to cost. Licences are l
 
 **Reverse calculation: the threshold.** When the revenue effect of a use case cannot be measured before the pilot, do not claim one. Calculate the threshold instead: how much additional revenue would close the gap?
 
-```math
-\text{required additional revenue} = \frac{\text{gap over the period}}{\text{gross margin}}
-```
+Required additional revenue = gap over the period ÷ gross margin.
 
 Show two thresholds:
 

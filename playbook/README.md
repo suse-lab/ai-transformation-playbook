@@ -4,7 +4,7 @@ How I run AI transformation in mid-sized companies: from the first diagnostic to
 
 Author: Sunarie Servais · Version 1.0 · December 2026
 
-> **Status:** Version 1.0. Method, structure and facts were checked in December 2026; legal dates against the Official Journal. Judgments and lessons are the author's own. Worked through on one full case study ([what that was](09-lessons.md#the-case-study-behind-these-lessons)); not yet on a client mandate.
+> **Status:** Version 1.0. Method, structure and facts were checked in December 2026; legal dates against the Official Journal. Judgments and lessons are the author's own. Worked through on one full case study ([see chapter 9](09-lessons.md#the-case-study-behind-these-lessons)); not yet on a client mandate.
 
 ## The playbook in two minutes
 
